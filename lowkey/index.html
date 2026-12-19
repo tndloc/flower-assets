@@ -16,17 +16,15 @@
 <link rel="preconnect" href="https://script.google.com">
 <style>
   html,body{margin:0;height:100%;background:#FDEFF3;overflow:hidden}
-  iframe{position:fixed;inset:0;width:100%;height:100%;height:100dvh;border:0;display:block;background:#FDEFF3}
-  .wait{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font:800 16px system-ui,sans-serif;color:#8A5A3B}
+  iframe{position:fixed;inset:0;z-index:1;width:100%;height:100%;height:100dvh;border:0;display:block;background:transparent}
+  .wait{position:fixed;inset:0;z-index:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font:800 16px system-ui,sans-serif;color:#8A5A3B}
   .wait img{width:96px;height:96px;border-radius:50%;border:4px solid #E9B44C;box-shadow:0 5px 0 #C98A2B;background:#F7EFDC;padding:6px;box-sizing:border-box}
   .wait a{color:#B42A5E}
 </style>
 </head>
 <body>
 <div class="wait" id="wait"><img src="../ui/logo-1.webp" alt=""><span>Đang mở vườn hoa…</span><noscript><a href="https://script.google.com/macros/s/AKfycbynN5fCz6CsANABU9hKKFQrfGEDtIADpZK9ITTZ7E3KNw-zMQ9KbVfobeAUCb2k08Ko/exec">Mở Hoa Viên LowKey</a></noscript></div>
+<!-- Lớp "Đang mở vườn hoa…" nằm dưới khung web: web vẽ xong là tự che lên trên. -->
 <iframe id="app" title="Hoa Viên LowKey" src="https://script.google.com/macros/s/AKfycbynN5fCz6CsANABU9hKKFQrfGEDtIADpZK9ITTZ7E3KNw-zMQ9KbVfobeAUCb2k08Ko/exec" allow="clipboard-write; fullscreen"></iframe>
-<script>
-  document.getElementById('app').addEventListener('load',function(){var w=document.getElementById('wait');if(w)w.remove();});
-</script>
 </body>
 </html>
